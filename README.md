@@ -105,7 +105,7 @@ As abas são calculadas por fórmulas a partir da aba Dados. Na atualização me
 
 ### 1. "Estou ganhando dinheiro?"
 
-**Sim.** A confeitaria teve lucro de **R$ 68.260  em 2025 e de **R$ 58.185 de janeiro a outubro de 2026**, com margem de **12,2%** nos dois períodos: cerca de R$ 12 de cada R$ 100 vendidos.
+**Sim.** A confeitaria teve lucro de **R$ 68.260  em 2025** e de **R$ 58.185 de janeiro a outubro de 2026**, com margem de **12,2%** nos dois períodos: cerca de R$ 12 de cada R$ 100 vendidos.
 
 O lucro calculado para 2025 ficou **~3,5% abaixo do valor do contador** (R$ 70,8 mil). A diferença vem de detalhes de classificação (como o gás e a parte do mercado usada na loja) e da estimativa conservadora das vendas de julho.
 
